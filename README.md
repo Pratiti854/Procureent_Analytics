@@ -1,1 +1,2 @@
 # Procureent_Analytics
+The main objective of this project is to analyse the last 12 months of mustard seed purchase data of Braj Oil and General Mills Pvt. Ltd. The project involves cleaning and organising data, comparing the company's purchase prices with market prices, and analysing how oil content affects seed prices. It will also examine the impact of government MSP procurement centres on the company's purchases. Finally, a dashboard and findings report will be developed to help the company make better purchasing decisions.
